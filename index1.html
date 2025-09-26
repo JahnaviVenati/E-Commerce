@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEasy - E-Commerce Showcase</title>
+<link href="style.css" rel="stylesheet"/>
+  
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+    <h2>ShopEasy</h2>
+  </div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Home -->
+<section id="home">
+  <div class="slide-container">
+    <div class="slide active"><img src="img5.jpg"><div class="overlay-text"><h2>Welcome to ShopEasy!</h2><p> Discover the latest trends in fashion, electronics, and lifestyle products all in one place. We bring you high-quality items at affordable prices, carefully selected to meet your needs. Enjoy a seamless shopping experience with fast delivery and secure payments. Our customer-first approach ensures your satisfaction with every purchase. Join thousands of happy shoppers and explore a world of style and convenience today!</p></div></div>
+    <div class="slide"><img src="img6.jpeg"><div class="overlay-text"><h2>Welcome to ShopEasy!</h2><p> Discover the latest trends in fashion, electronics, and lifestyle products all in one place. We bring you high-quality items at affordable prices, carefully selected to meet your needs. Enjoy a seamless shopping experience with fast delivery and secure payments. Our customer-first approach ensures your satisfaction with every purchase. Join thousands of happy shoppers and explore a world of style and convenience today!</p></div></div>
+    <div class="slide"><img src="img7.jpg"><div class="overlay-text"><p>Welcome to ShopEasy!</h2><p> Discover the latest trends in fashion, electronics, and lifestyle products all in one place. We bring you high-quality items at affordable prices, carefully selected to meet your needs. Enjoy a seamless shopping experience with fast delivery and secure payments. Our customer-first approach ensures your satisfaction with every purchase. Join thousands of happy shoppers and explore a world of style and convenience today!</p></div></div>
+    <div class="slider-nav">
+      <span id="prev">&#10094;</span>
+      <span id="next">&#10095;</span>
+    </div>
+    <div class="dots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="about-container">
+    <img src="about.jpg" alt="About Us">
+    <div class="about-text">
+      <h2>About Our Company</h2>
+      <p>At ShopEasy, our mission is to make online shopping simple and enjoyable for everyone.
+         We believe that quality products and excellent service should go hand in hand. Our team carefully selects each item to ensure it meets our high standards. 
+         Every purchase is handled with care, from order to delivery.
+         We strive to create a shopping experience that delights our customers every time.</p>
+         <p>Since our inception, we have grown from a small local store into a global online marketplace. 
+            We focus on bringing the latest trends in fashion, gadgets, and lifestyle products. Our commitment to transparency and trust has helped us build strong customer relationships.
+             We continuously innovate to provide features that make shopping easier. Your satisfaction is our top priority in every interaction.</p>
+             <p><b>1.Customer-Centric Approach:</b> We prioritize our customers’ satisfaction in every aspect of shopping.<br>
+
+<b>2.High-Quality Products:</b> Every item is carefully selected to meet our standards for quality and style.<br>
+
+<b>3.Global Marketplace:</b> From a small store to a worldwide online presence, offering diverse products.<br>
+
+<b>4.Fast & Secure Service:</b> Reliable shipping, secure payments, and responsive customer support.<br>
+
+<b>5.Innovation & Sustainability:</b> Continuously improving our platform while promoting ethical and eco-friendly practices.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <h2>Our Products</h2>
+  <div class="gallery-grid" id="productGrid"></div>
+</section>
+
+<!-- Services & Feedback -->
+<section id="services">
+  <h2>Customer Feedback & Services</h2>
+  <div class="feedback-grid" id="feedbackGrid"></div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="contact-container">
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+        <div id="formMsg"></div>
+      </form>
+    </div>
+    <div class="owner-details">
+      <h2>Owner Details</h2>
+      <p><strong>Name:</strong> John Doe</p>
+      <p><strong>Mobile:</strong> +123 456 7890</p>
+      <p><strong>Email:</strong> contact@shopeasy.com</p>
+      <p><strong>Address:</strong> 123 E-commerce Street, City, Country</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 ShopEasy. All Rights Reserved.</p>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <span class="close-btn" id="closeModal">&times;</span>
+  <div class="modal-content">
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalTitle"></h3>
+    <p id="modalPrice"></p>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

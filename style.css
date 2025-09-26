@@ -1,0 +1,73 @@
+ *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:Arial,sans-serif;line-height:1.6;scroll-behavior:smooth;background:#111;color:#f5f5f5;}
+  a{text-decoration:none;color:inherit;}
+
+  /* Navbar */
+  nav{position:fixed;top:0;left:0;width:100%;background:#000;color:#fff;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:0 30px;height:60px;}
+  nav .logo{display:flex;align-items:center;}
+  nav .logo img{height:40px;margin-right:10px;}
+  nav ul{display:flex;list-style:none;}
+  nav li{margin:0 10px;}
+  nav a{display:block;padding:15px;font-weight:bold;color:white;transition:0.3s;}
+  nav a:hover{color:#f39c12;}
+
+  section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 20px;position:relative;}
+
+  /* Home slider */
+  #home{position:relative;overflow:hidden;}
+  .slide-container{position:relative;width:100%;height:100vh;}
+  .slide{display:none;width:100%;height:100vh;position:absolute;top:0;left:0;}
+  .slide img{width:100%;height:100%;object-fit:cover;opacity:0.6;}
+  .slide.active{display:block;}
+  .overlay-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-align:center;max-width:70%;}
+  .overlay-text h1{font-size:3rem;margin-bottom:10px;}
+  .overlay-text p{font-size:1.1rem;margin:5px 0;}
+  .slider-nav{position:absolute;width:100%;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;padding:0 20px;}
+  .slider-nav span{font-size:2rem;color:#fff;cursor:pointer;background:rgba(0,0,0,0.4);padding:10px;border-radius:50%;transition:0.3s;}
+  .slider-nav span:hover{background:#f39c12;}
+  .dots{position:absolute;bottom:20px;display:flex;justify-content:center;width:100%;}
+  .dot{height:15px;width:15px;margin:0 5px;background:#bbb;border-radius:50%;display:inline-block;cursor:pointer;transition:0.3s;}
+  .dot.active{background:#f39c12;}
+
+  /* About section */
+  #about{background:url('img1.jpg') no-repeat center/cover;}
+  .about-container{background:rgba(0,0,0,0.85);color:#eee;display:flex;flex-wrap:wrap;width:94%;margin:8% 3%;padding:60px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.6);}
+  .about-container img{width:40%;border-radius:10px;margin-right:20px;object-fit:cover;}
+  .about-text{flex:1;min-width:300px;}
+  .about-text p{margin-bottom:15px;font-size:1rem;}
+
+  /* Gallery */
+  #gallery{background:url('img2.png') no-repeat center/cover;color:#fff;padding:60px 20px; opacity:0.7px;}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:95%;margin:auto;}
+  .product{background:rgba(0,0,0,0.7);padding:10px;border-radius:8px;text-align:center;cursor:pointer;transition:0.3s;}
+  .product:hover{transform:scale(1.05);}
+  .product img{width:100%;border-radius:6px;height:200px;object-fit:cover;}
+  .product p.desc{font-size:0.9rem;color:#bbb;margin-top:5px;}
+
+  /* Services & Feedback */
+  #services{background:url('img3.jpg') no-repeat center/cover;color:#fff;padding:60px 20px;}
+  .feedback-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:95%;margin:auto;}
+  .feedback-card{background:rgba(0,0,0,0.75);padding:20px;border-radius:10px;display:flex;align-items:flex-start;gap:15px;transition:0.3s;}
+  .feedback-card img{width:60px;height:60px;border-radius:50%;object-fit:cover;}
+  .feedback-info h4{margin-bottom:5px;font-size:1rem;}
+  .stars{color:#f39c12;margin-bottom:5px;}
+  .feedback-info p{font-size:0.9rem;color:#ddd;}
+
+  /* Contact */
+  #contact{background:url('img4.jpg') no-repeat center/cover;padding:60px 20px;color:#fff;}
+  .contact-container{display:flex;flex-wrap:wrap;max-width:1000px;margin:auto;background:rgba(0,0,0,0.85);padding:30px;border-radius:10px;}
+  .contact-form{flex:1;min-width:250px;margin-right:20px;}
+  .contact-form input,.contact-form textarea{width:100%;padding:10px;margin:10px 0;border:none;border-radius:5px;background:#222;color:#fff;}
+  .contact-form button{padding:10px 20px;background:#f39c12;color:#fff;border:none;border-radius:5px;cursor:pointer;transition:0.3s;}
+  .contact-form button:hover{background:#d35400;}
+  .owner-details{flex:1;min-width:250px;padding:10px;}
+
+  #formMsg{margin-top:10px;font-size:0.9rem;border-radius:6px;padding:8px 12px;}
+
+  footer{background:#000;color:white;text-align:center;padding:15px;}
+
+  /* Modal */
+  .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);align-items:center;justify-content:center;z-index:2000;}
+  .modal-content{background:white;color:#000;padding:20px;border-radius:10px;text-align:center;max-width:500px;}
+  .modal-content img{max-width:100%;border-radius:6px;}
+  .close-btn{position:absolute;top:10px;right:20px;font-size:30px;color:white;cursor:pointer;}
